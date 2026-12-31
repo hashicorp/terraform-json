@@ -1,6 +1,6 @@
 module github.com/hashicorp/terraform-json
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/davecgh/go-spew v1.1.1
@@ -16,5 +16,5 @@ require (
 	github.com/apparentlymart/go-textseg/v15 v15.0.0 // indirect
 	github.com/apparentlymart/go-textseg/v17 v17.0.1 // indirect
 	github.com/mitchellh/reflectwalk v1.0.2 // indirect
-	golang.org/x/text v0.11.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
